@@ -1,0 +1,6 @@
+{
+  "name": "Alshifa Mobile",
+  "description": "Alshifa Mobile & Electronics - E-Commerce Shop, Repair Bookings, Job Cards & Payment Invoices",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
